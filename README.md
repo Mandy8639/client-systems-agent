@@ -30,7 +30,7 @@ measured, not asserted.
 | False publishes / false holds | 0 / 0 |
 | Human gates checked | 48/48 |
 | Spend | $0.00 |
-| Golden hash | `e4598d02a8af645b6799df53d0dd09051554a998ae2ff7944a3dffdeb1fcc3da` |
+| Golden hash | `f3e507d0b46c3a3e790085a659f62d83ae36bdc546449ecc45c9d1d8ed23dc6a` |
 | Retrieval, mean recall over the 12 clean cases (105-record corpus) | keyword 0.6667 / 0.6667, vector 1.0000 / 1.0000, hybrid 0.6667 / 0.6667 (recall@5 / recall@10) |
 
 Retrieval is a measured head-to-head, not a claim: keyword is exact but blind

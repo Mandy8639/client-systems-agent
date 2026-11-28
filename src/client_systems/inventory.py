@@ -345,7 +345,9 @@ def _facts(
     coverage and eval numbers are synthetic corpus facts, labelled as
     such everywhere they are shown.
     """
-    shared_coverage = 55 + (index * 7) % 40  # 55..94
+    # 40..94: some records fall below the 50% extend threshold,
+    # so the build branch is reachable on this corpus.
+    shared_coverage = 40 + (index * 7) % 55
     eval_coverage = 50 + (index * 5) % 45  # 50..94
     extend_days = 2 + (index * 3) % 12  # 2..13
     bespoke_days = 10 + (index * 5) % 20  # 10..29
