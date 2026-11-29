@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import {
   api,
+  isDemoMode,
   type Asset,
   type AuditEntry,
   type CaseSummary,
@@ -40,6 +41,7 @@ export default function App() {
   const [audit, setAudit] = useState<AuditEntry[]>([]);
   const [selected, setSelected] = useState<CaseSummary | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [demoMode, setDemoMode] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [question, setQuestion] = useState("");
   const [requester, setRequester] = useState("REQ-01");
@@ -69,6 +71,7 @@ export default function App() {
       setEvalReport(report);
       setMemory(memoryData);
       setAudit(auditData);
+      setDemoMode(isDemoMode());
       setError(null);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Failed to load data");
@@ -157,6 +160,17 @@ export default function App() {
         </div>
       </header>
 
+      {demoMode && (
+        <div className="alert ok">
+          <span>
+            Static demo — runs entirely in the browser from a frozen snapshot of the real eval
+            data (48/48, workflow decisions 12/12). Intake, publish, pause and dreaming need
+            the live API: run the FastAPI backend locally (see README). Nothing here publishes
+            or changes a real system.
+          </span>
+        </div>
+      )}
+
       {error && (
         <div className="alert error">
           <span>{error}</span>
@@ -242,8 +256,24 @@ export default function App() {
               />
             </label>
             <div className="actions">
-              <button onClick={() => void submitIntake()}>Submit question (gate 1)</button>
+              <button
+                onClick={() => void submitIntake()}
+                disabled={demoMode}
+                title={
+                  demoMode
+                    ? "Static demo — start the API locally to submit questions"
+                    : undefined
+                }
+              >
+                Submit question (gate 1)
+              </button>
             </div>
+            {demoMode && (
+              <p className="muted">
+                Intake is disabled in the static demo — start the API locally to submit
+                questions.
+              </p>
+            )}
           </div>
 
           <h2>Capability queue</h2>
@@ -346,14 +376,36 @@ export default function App() {
               {selected.decision === "PROPOSE" && !selected.paused && (
                 <div className="actions">
                   {!selected.applied && (
-                    <button onClick={() => void gate2("publish", selected.case_id)}>
+                    <button
+                      onClick={() => void gate2("publish", selected.case_id)}
+                      disabled={demoMode}
+                      title={
+                        demoMode
+                          ? "Static demo — start the API locally to publish"
+                          : undefined
+                      }
+                    >
                       Publish (gate 2)
                     </button>
                   )}
                   {selected.applied && (
-                    <button onClick={() => void gate2("pause", selected.case_id)}>
+                    <button
+                      onClick={() => void gate2("pause", selected.case_id)}
+                      disabled={demoMode}
+                      title={
+                        demoMode
+                          ? "Static demo — start the API locally to pause"
+                          : undefined
+                      }
+                    >
                       Pause published plan (gate 2)
                     </button>
+                  )}
+                  {demoMode && (
+                    <p className="muted">
+                      Gate 2 actions are disabled in the static demo — start the API locally
+                      to publish or pause.
+                    </p>
                   )}
                 </div>
               )}
@@ -597,8 +649,21 @@ export default function App() {
                 {memory.summary.dreams}
               </p>
               <div className="actions">
-                <button onClick={() => void runDream()}>Run dreaming consolidation</button>
+                <button
+                  onClick={() => void runDream()}
+                  disabled={demoMode}
+                  title={
+                    demoMode ? "Static demo — start the API locally to run dreaming" : undefined
+                  }
+                >
+                  Run dreaming consolidation
+                </button>
               </div>
+              {demoMode && (
+                <p className="muted">
+                  Dreaming is disabled in the static demo — start the API locally to run it.
+                </p>
+              )}
               {memory.wiki.length > 0 && (
                 <>
                   <h3>Consolidated wiki</h3>

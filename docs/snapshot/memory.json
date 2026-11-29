@@ -1,0 +1,327 @@
+{
+  "summary": {
+    "requesters": 4,
+    "notes": 48,
+    "wiki_entries": 33,
+    "dreams": 36
+  },
+  "wiki": [
+    {
+      "domain": "logistics",
+      "topic": "schedule",
+      "note_count": 2,
+      "sources": [
+        "EF-020",
+        "EF-029"
+      ]
+    },
+    {
+      "domain": "logistics",
+      "topic": "sync",
+      "note_count": 2,
+      "sources": [
+        "EF-020",
+        "EF-029"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "calibration",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "inventory",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "machine",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "maintenance",
+      "note_count": 3,
+      "sources": [
+        "EF-010",
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "method",
+      "note_count": 2,
+      "sources": [
+        "EF-022",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "monitoring",
+      "note_count": 2,
+      "sources": [
+        "EF-032",
+        "EF-034"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "parts",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "preventive",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "reading",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "schedule",
+      "note_count": 5,
+      "sources": [
+        "EF-003",
+        "EF-028",
+        "EF-040",
+        "EF-044",
+        "EF-047"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "spare",
+      "note_count": 3,
+      "sources": [
+        "EF-022",
+        "EF-024",
+        "EF-026"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "vibration",
+      "note_count": 2,
+      "sources": [
+        "EF-032",
+        "EF-034"
+      ]
+    },
+    {
+      "domain": "maintenance",
+      "topic": "windows",
+      "note_count": 2,
+      "sources": [
+        "EF-013",
+        "EF-016"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "capacity",
+      "note_count": 3,
+      "sources": [
+        "EF-021",
+        "EF-023",
+        "EF-025"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "check",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "flow",
+      "note_count": 2,
+      "sources": [
+        "EF-002",
+        "EF-021"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "order",
+      "note_count": 4,
+      "sources": [
+        "EF-002",
+        "EF-031",
+        "EF-037",
+        "EF-045"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "production",
+      "note_count": 2,
+      "sources": [
+        "EF-001",
+        "EF-039"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "readiness",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "reading",
+      "note_count": 4,
+      "sources": [
+        "EF-025",
+        "EF-033",
+        "EF-037",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "release",
+      "note_count": 2,
+      "sources": [
+        "EF-031",
+        "EF-037"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "schedule",
+      "note_count": 3,
+      "sources": [
+        "EF-001",
+        "EF-017",
+        "EF-039"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "shipment",
+      "note_count": 2,
+      "sources": [
+        "EF-033",
+        "EF-043"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "sync",
+      "note_count": 2,
+      "sources": [
+        "EF-001",
+        "EF-039"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "timing",
+      "note_count": 2,
+      "sources": [
+        "EF-031",
+        "EF-037"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "utilisation",
+      "note_count": 3,
+      "sources": [
+        "EF-021",
+        "EF-023",
+        "EF-025"
+      ]
+    },
+    {
+      "domain": "production",
+      "topic": "work",
+      "note_count": 2,
+      "sources": [
+        "EF-002",
+        "EF-023"
+      ]
+    },
+    {
+      "domain": "quality",
+      "topic": "complaint",
+      "note_count": 2,
+      "sources": [
+        "EF-036",
+        "EF-042"
+      ]
+    },
+    {
+      "domain": "quality",
+      "topic": "customer",
+      "note_count": 2,
+      "sources": [
+        "EF-036",
+        "EF-042"
+      ]
+    },
+    {
+      "domain": "quality",
+      "topic": "defect",
+      "note_count": 2,
+      "sources": [
+        "EF-011",
+        "EF-015"
+      ]
+    },
+    {
+      "domain": "quality",
+      "topic": "triage",
+      "note_count": 2,
+      "sources": [
+        "EF-036",
+        "EF-042"
+      ]
+    }
+  ]
+}

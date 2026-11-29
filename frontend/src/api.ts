@@ -164,21 +164,76 @@ export interface AuditEntry {
   detail: string;
 }
 
+// Static-demo fallback: GitHub Pages serves no backend, so when the
+// FastAPI backend is unreachable a GET falls back to the frozen snapshot
+// captured from the real API (frontend/public/snapshot/*.json — see
+// scripts/capture_snapshot.py). The live API is always tried first, so
+// local dev is unchanged, and the snapshot is verbatim API output — no
+// invented numbers. POSTs never run against the snapshot: intake,
+// publish, pause and dreaming need the live backend, and faking a
+// publish would be dishonest. The UI disables those controls and says
+// so while demo mode is active.
+
+let demoMode = false;
+
+export function isDemoMode(): boolean {
+  return demoMode;
+}
+
+const DEMO_ACTION_MESSAGE =
+  "Static demo: this action needs the live API — run the FastAPI backend locally (see README). Nothing was published or changed.";
+
+const SNAPSHOT: Record<string, string> = {
+  "/api/health": "health",
+  "/api/domains": "domains",
+  "/api/assets": "assets",
+  "/api/exceptions": "exceptions",
+  "/api/tradeoffs": "tradeoffs",
+  "/api/cases": "cases",
+  "/api/retrieval": "retrieval",
+  "/api/eval": "eval",
+  "/api/memory": "memory",
+  "/api/audit": "audit",
+};
+
 async function get<T>(path: string): Promise<T> {
-  const response = await fetch(path);
-  if (!response.ok) {
-    throw new Error(`${path} failed: ${response.status}`);
+  let response: Response | null = null;
+  try {
+    response = await fetch(path);
+  } catch {
+    response = null; // No backend reachable at all.
   }
-  return response.json() as Promise<T>;
+  if (response !== null && response.ok) {
+    return response.json() as Promise<T>;
+  }
+  // Live API unreachable or not serving this path (GitHub Pages returns
+  // 404 for /api/*): fall back to the frozen snapshot.
+  const name = SNAPSHOT[path];
+  if (name) {
+    const snapshot = await fetch(`${import.meta.env.BASE_URL}snapshot/${name}.json`);
+    if (snapshot.ok) {
+      demoMode = true;
+      return snapshot.json() as Promise<T>;
+    }
+  }
+  throw new Error(`${path} failed: no live API and no snapshot available`);
 }
 
 async function post<T>(path: string, body?: unknown): Promise<T> {
-  const response = await fetch(path, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
+  let response: Response;
+  try {
+    response = await fetch(path, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new Error(DEMO_ACTION_MESSAGE);
+  }
   if (!response.ok) {
+    if (demoMode) {
+      throw new Error(DEMO_ACTION_MESSAGE);
+    }
     const text = await response.text();
     throw new Error(`${path} failed: ${response.status} ${text}`);
   }

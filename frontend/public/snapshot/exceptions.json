@@ -1,0 +1,434 @@
+[
+  {
+    "asset_id": "RN-PR-01",
+    "name": "production schedule sync \u2014 capability note",
+    "reason": "accuracy 83% below the 90% threshold for production",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "RN-PR-04",
+    "name": "capacity utilisation \u2014 capability note",
+    "reason": "accuracy 84% below the 90% threshold for production",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "RN-PR-07",
+    "name": "shipment readiness check \u2014 capability note",
+    "reason": "accuracy 84% below the 90% threshold for production",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "RN-PR-09",
+    "name": "throughput forecast \u2014 capability note",
+    "reason": "accuracy 85% below the 90% threshold for production",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "SH-PR-02",
+    "name": "schedule adherence daily summary",
+    "reason": "accuracy 86% below the 90% threshold for production",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "SH-PR-04",
+    "name": "scrap daily summary",
+    "reason": "accuracy 82% below the 90% threshold for production",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "SH-PR-05",
+    "name": "throughput daily summary",
+    "reason": "accuracy 86% below the 90% threshold for production",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "SH-PR-07",
+    "name": "order releases daily summary",
+    "reason": "accuracy 87% below the 90% threshold for production",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "MN-PR-02",
+    "name": "Changeovers without the bottleneck",
+    "reason": "accuracy 81% below the 90% threshold for production",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "MN-PR-03",
+    "name": "Capacity planning with sparse data",
+    "reason": "accuracy 88% below the 90% threshold for production",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "MN-PR-05",
+    "name": "Throughput by product line",
+    "reason": "accuracy 84% below the 90% threshold for production",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "CS-PR-01",
+    "name": "schedule_sync.py",
+    "reason": "accuracy 88% below the 90% threshold for production",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "CS-PR-03",
+    "name": "throughput.py",
+    "reason": "accuracy 89% below the 90% threshold for production",
+    "accuracy_pct": 89,
+    "accuracy_threshold": 90,
+    "stage": "deployed",
+    "owner": "Amara Osei"
+  },
+  {
+    "asset_id": "RN-MA-01",
+    "name": "predictive upkeep alerts \u2014 capability note",
+    "reason": "accuracy 83% below the 88% threshold for maintenance",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "RN-MA-04",
+    "name": "breakdown response time \u2014 capability note",
+    "reason": "accuracy 86% below the 88% threshold for maintenance",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "RN-MA-06",
+    "name": "vibration monitoring \u2014 capability note",
+    "reason": "accuracy 79% below the 88% threshold for maintenance",
+    "accuracy_pct": 79,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "RN-MA-09",
+    "name": "asset health score \u2014 capability note",
+    "reason": "accuracy 85% below the 88% threshold for maintenance",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "SH-MA-01",
+    "name": "breakdown daily summary",
+    "reason": "accuracy 81% below the 88% threshold for maintenance",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "SH-MA-04",
+    "name": "backlog daily summary",
+    "reason": "accuracy 84% below the 88% threshold for maintenance",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "SH-MA-07",
+    "name": "vibration daily summary",
+    "reason": "accuracy 87% below the 88% threshold for maintenance",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "MN-MA-01",
+    "name": "Predictive maintenance at scale",
+    "reason": "accuracy 83% below the 88% threshold for maintenance",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "MN-MA-04",
+    "name": "Breakdowns: early warning signals",
+    "reason": "accuracy 86% below the 88% threshold for maintenance",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "CS-MA-01",
+    "name": "vibration_check.py",
+    "reason": "accuracy 82% below the 88% threshold for maintenance",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "CS-MA-04",
+    "name": "dispatch.py",
+    "reason": "accuracy 85% below the 88% threshold for maintenance",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 88,
+    "stage": "deployed",
+    "owner": "Jonas Weber"
+  },
+  {
+    "asset_id": "RN-QU-02",
+    "name": "fault rate tracking \u2014 capability note",
+    "reason": "accuracy 81% below the 85% threshold for quality",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "RN-QU-05",
+    "name": "non-conformance reports \u2014 capability note",
+    "reason": "accuracy 84% below the 85% threshold for quality",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "RN-QU-10",
+    "name": "customer complaint triage \u2014 capability note",
+    "reason": "accuracy 80% below the 85% threshold for quality",
+    "accuracy_pct": 80,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "SH-QU-05",
+    "name": "complaints daily summary",
+    "reason": "accuracy 82% below the 85% threshold for quality",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "SH-QU-08",
+    "name": "supplier audits daily summary",
+    "reason": "accuracy 82% below the 85% threshold for quality",
+    "accuracy_pct": 82,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "MN-QU-02",
+    "name": "Defect triage that routes itself",
+    "reason": "accuracy 83% below the 85% threshold for quality",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "MN-QU-05",
+    "name": "Gauge repeatability customers trust",
+    "reason": "accuracy 84% below the 85% threshold for quality",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "CS-QU-03",
+    "name": "yield.py",
+    "reason": "accuracy 84% below the 85% threshold for quality",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 85,
+    "stage": "deployed",
+    "owner": "Lena Fischer"
+  },
+  {
+    "asset_id": "RN-LO-01",
+    "name": "delivery exception handling \u2014 capability note",
+    "reason": "accuracy 83% below the 92% threshold for logistics",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "RN-LO-02",
+    "name": "warehouse pick accuracy \u2014 capability note",
+    "reason": "accuracy 90% below the 92% threshold for logistics",
+    "accuracy_pct": 90,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "RN-LO-04",
+    "name": "supplier lead time \u2014 capability note",
+    "reason": "accuracy 86% below the 92% threshold for logistics",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "RN-LO-06",
+    "name": "delivery schedule sync \u2014 capability note",
+    "reason": "accuracy 79% below the 92% threshold for logistics",
+    "accuracy_pct": 79,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "RN-LO-07",
+    "name": "returns processing \u2014 capability note",
+    "reason": "accuracy 86% below the 92% threshold for logistics",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "RN-LO-09",
+    "name": "customs documentation \u2014 capability note",
+    "reason": "accuracy 85% below the 92% threshold for logistics",
+    "accuracy_pct": 85,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "SH-LO-01",
+    "name": "shipments daily summary",
+    "reason": "accuracy 81% below the 92% threshold for logistics",
+    "accuracy_pct": 81,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "SH-LO-02",
+    "name": "pick accuracy daily summary",
+    "reason": "accuracy 88% below the 92% threshold for logistics",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "SH-LO-04",
+    "name": "returns daily summary",
+    "reason": "accuracy 84% below the 92% threshold for logistics",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "SH-LO-05",
+    "name": "freight daily summary",
+    "reason": "accuracy 88% below the 92% threshold for logistics",
+    "accuracy_pct": 88,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "SH-LO-07",
+    "name": "customs daily summary",
+    "reason": "accuracy 87% below the 92% threshold for logistics",
+    "accuracy_pct": 87,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "MN-LO-02",
+    "name": "Lead times that stay in sync",
+    "reason": "accuracy 83% below the 92% threshold for logistics",
+    "accuracy_pct": 83,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "MN-LO-03",
+    "name": "Backorders: early warning signals",
+    "reason": "accuracy 90% below the 92% threshold for logistics",
+    "accuracy_pct": 90,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "MN-LO-05",
+    "name": "Freight costs under control",
+    "reason": "accuracy 86% below the 92% threshold for logistics",
+    "accuracy_pct": 86,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "CS-LO-02",
+    "name": "lead_time.py",
+    "reason": "accuracy 84% below the 92% threshold for logistics",
+    "accuracy_pct": 84,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  },
+  {
+    "asset_id": "CS-LO-03",
+    "name": "shipment_track.py",
+    "reason": "accuracy 89% below the 92% threshold for logistics",
+    "accuracy_pct": 89,
+    "accuracy_threshold": 92,
+    "stage": "deployed",
+    "owner": "Tomasz Nowak"
+  }
+]

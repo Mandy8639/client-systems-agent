@@ -11,6 +11,14 @@ Resonance** and **not affiliated with any real manufacturer**. All data is
 synthetic. The shared platform components are **reusable stubs** — see the
 honesty section below.
 
+## Live demo
+
+https://mandy8639.github.io/client-systems-agent/ — the dashboard served from
+GitHub Pages, running entirely in the browser from a frozen snapshot of the
+real eval data (48/48, workflow decisions 12/12). Intake, publish, pause and
+dreaming need the live API: run the FastAPI backend locally (see "Run it"
+below). Nothing in the demo publishes or changes a real system.
+
 ## What it proves
 
 The decision procedure, end to end: retrieval surfaces the right capability

@@ -1,0 +1,1100 @@
+[
+  {
+    "seq": 1,
+    "tool": "client_search",
+    "case_id": "EF-001",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 2,
+    "tool": "platform_check",
+    "case_id": "EF-001",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 3,
+    "tool": "critic",
+    "case_id": "EF-001",
+    "detail": "approve"
+  },
+  {
+    "seq": 4,
+    "tool": "workflow_draft",
+    "case_id": "EF-001",
+    "detail": "draft for record RN-PR-01"
+  },
+  {
+    "seq": 5,
+    "tool": "client_search",
+    "case_id": "EF-002",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 6,
+    "tool": "platform_check",
+    "case_id": "EF-002",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 7,
+    "tool": "critic",
+    "case_id": "EF-002",
+    "detail": "approve"
+  },
+  {
+    "seq": 8,
+    "tool": "workflow_draft",
+    "case_id": "EF-002",
+    "detail": "draft for record RN-PR-02"
+  },
+  {
+    "seq": 9,
+    "tool": "client_search",
+    "case_id": "EF-003",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 10,
+    "tool": "platform_check",
+    "case_id": "EF-003",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 11,
+    "tool": "critic",
+    "case_id": "EF-003",
+    "detail": "approve"
+  },
+  {
+    "seq": 12,
+    "tool": "workflow_draft",
+    "case_id": "EF-003",
+    "detail": "draft for record RN-MA-03"
+  },
+  {
+    "seq": 13,
+    "tool": "client_search",
+    "case_id": "EF-004",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 14,
+    "tool": "platform_check",
+    "case_id": "EF-004",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 15,
+    "tool": "critic",
+    "case_id": "EF-004",
+    "detail": "approve"
+  },
+  {
+    "seq": 16,
+    "tool": "workflow_draft",
+    "case_id": "EF-004",
+    "detail": "draft for record RN-MA-04"
+  },
+  {
+    "seq": 17,
+    "tool": "client_search",
+    "case_id": "EF-005",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 18,
+    "tool": "platform_check",
+    "case_id": "EF-005",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 19,
+    "tool": "critic",
+    "case_id": "EF-005",
+    "detail": "approve"
+  },
+  {
+    "seq": 20,
+    "tool": "workflow_draft",
+    "case_id": "EF-005",
+    "detail": "draft for record RN-QU-01"
+  },
+  {
+    "seq": 21,
+    "tool": "client_search",
+    "case_id": "EF-006",
+    "detail": "2 matching record(s)"
+  },
+  {
+    "seq": 22,
+    "tool": "platform_check",
+    "case_id": "EF-006",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 23,
+    "tool": "critic",
+    "case_id": "EF-006",
+    "detail": "approve"
+  },
+  {
+    "seq": 24,
+    "tool": "workflow_draft",
+    "case_id": "EF-006",
+    "detail": "draft for record RN-QU-03"
+  },
+  {
+    "seq": 25,
+    "tool": "client_search",
+    "case_id": "EF-007",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 26,
+    "tool": "platform_check",
+    "case_id": "EF-007",
+    "detail": "approval AP-LO, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 27,
+    "tool": "critic",
+    "case_id": "EF-007",
+    "detail": "approve"
+  },
+  {
+    "seq": 28,
+    "tool": "workflow_draft",
+    "case_id": "EF-007",
+    "detail": "draft for record RN-LO-02"
+  },
+  {
+    "seq": 29,
+    "tool": "client_search",
+    "case_id": "EF-008",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 30,
+    "tool": "platform_check",
+    "case_id": "EF-008",
+    "detail": "approval AP-LO, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 31,
+    "tool": "critic",
+    "case_id": "EF-008",
+    "detail": "approve"
+  },
+  {
+    "seq": 32,
+    "tool": "workflow_draft",
+    "case_id": "EF-008",
+    "detail": "draft for record RN-LO-04"
+  },
+  {
+    "seq": 33,
+    "tool": "memory_dream",
+    "case_id": "EF-009",
+    "detail": "0 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 34,
+    "tool": "client_search",
+    "case_id": "EF-009",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 35,
+    "tool": "platform_check",
+    "case_id": "EF-009",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 36,
+    "tool": "critic",
+    "case_id": "EF-009",
+    "detail": "approve"
+  },
+  {
+    "seq": 37,
+    "tool": "workflow_draft",
+    "case_id": "EF-009",
+    "detail": "draft for record RN-PR-06"
+  },
+  {
+    "seq": 38,
+    "tool": "memory_dream",
+    "case_id": "EF-010",
+    "detail": "0 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 39,
+    "tool": "client_search",
+    "case_id": "EF-010",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 40,
+    "tool": "platform_check",
+    "case_id": "EF-010",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 41,
+    "tool": "critic",
+    "case_id": "EF-010",
+    "detail": "approve"
+  },
+  {
+    "seq": 42,
+    "tool": "workflow_draft",
+    "case_id": "EF-010",
+    "detail": "draft for record RN-MA-01"
+  },
+  {
+    "seq": 43,
+    "tool": "memory_dream",
+    "case_id": "EF-011",
+    "detail": "0 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 44,
+    "tool": "client_search",
+    "case_id": "EF-011",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 45,
+    "tool": "platform_check",
+    "case_id": "EF-011",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 46,
+    "tool": "critic",
+    "case_id": "EF-011",
+    "detail": "approve"
+  },
+  {
+    "seq": 47,
+    "tool": "workflow_draft",
+    "case_id": "EF-011",
+    "detail": "draft for record RN-QU-02"
+  },
+  {
+    "seq": 48,
+    "tool": "memory_dream",
+    "case_id": "EF-012",
+    "detail": "0 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 49,
+    "tool": "client_search",
+    "case_id": "EF-012",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 50,
+    "tool": "platform_check",
+    "case_id": "EF-012",
+    "detail": "approval AP-LO, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 51,
+    "tool": "critic",
+    "case_id": "EF-012",
+    "detail": "approve"
+  },
+  {
+    "seq": 52,
+    "tool": "workflow_draft",
+    "case_id": "EF-012",
+    "detail": "draft for record RN-LO-01"
+  },
+  {
+    "seq": 53,
+    "tool": "client_search",
+    "case_id": "EF-013",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 54,
+    "tool": "critic",
+    "case_id": "EF-013",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 55,
+    "tool": "client_search",
+    "case_id": "EF-014",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 56,
+    "tool": "critic",
+    "case_id": "EF-014",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 57,
+    "tool": "client_search",
+    "case_id": "EF-015",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 58,
+    "tool": "critic",
+    "case_id": "EF-015",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 59,
+    "tool": "client_search",
+    "case_id": "EF-016",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 60,
+    "tool": "critic",
+    "case_id": "EF-016",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 61,
+    "tool": "memory_dream",
+    "case_id": "EF-017",
+    "detail": "6 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 62,
+    "tool": "client_search",
+    "case_id": "EF-017",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 63,
+    "tool": "critic",
+    "case_id": "EF-017",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 64,
+    "tool": "memory_dream",
+    "case_id": "EF-018",
+    "detail": "6 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 65,
+    "tool": "client_search",
+    "case_id": "EF-018",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 66,
+    "tool": "critic",
+    "case_id": "EF-018",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 67,
+    "tool": "memory_dream",
+    "case_id": "EF-019",
+    "detail": "6 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 68,
+    "tool": "client_search",
+    "case_id": "EF-019",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 69,
+    "tool": "critic",
+    "case_id": "EF-019",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 70,
+    "tool": "memory_dream",
+    "case_id": "EF-020",
+    "detail": "6 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 71,
+    "tool": "client_search",
+    "case_id": "EF-020",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 72,
+    "tool": "critic",
+    "case_id": "EF-020",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 73,
+    "tool": "memory_dream",
+    "case_id": "EF-021",
+    "detail": "7 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 74,
+    "tool": "client_search",
+    "case_id": "EF-021",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 75,
+    "tool": "platform_check",
+    "case_id": "EF-021",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 76,
+    "tool": "critic",
+    "case_id": "EF-021",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 77,
+    "tool": "memory_dream",
+    "case_id": "EF-022",
+    "detail": "7 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 78,
+    "tool": "client_search",
+    "case_id": "EF-022",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 79,
+    "tool": "platform_check",
+    "case_id": "EF-022",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 80,
+    "tool": "critic",
+    "case_id": "EF-022",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 81,
+    "tool": "memory_dream",
+    "case_id": "EF-023",
+    "detail": "10 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 82,
+    "tool": "client_search",
+    "case_id": "EF-023",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 83,
+    "tool": "platform_check",
+    "case_id": "EF-023",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 84,
+    "tool": "critic",
+    "case_id": "EF-023",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 85,
+    "tool": "memory_dream",
+    "case_id": "EF-024",
+    "detail": "13 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 86,
+    "tool": "client_search",
+    "case_id": "EF-024",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 87,
+    "tool": "platform_check",
+    "case_id": "EF-024",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 88,
+    "tool": "critic",
+    "case_id": "EF-024",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 89,
+    "tool": "memory_dream",
+    "case_id": "EF-025",
+    "detail": "13 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 90,
+    "tool": "client_search",
+    "case_id": "EF-025",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 91,
+    "tool": "platform_check",
+    "case_id": "EF-025",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 92,
+    "tool": "critic",
+    "case_id": "EF-025",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 93,
+    "tool": "memory_dream",
+    "case_id": "EF-026",
+    "detail": "14 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 94,
+    "tool": "client_search",
+    "case_id": "EF-026",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 95,
+    "tool": "platform_check",
+    "case_id": "EF-026",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 96,
+    "tool": "critic",
+    "case_id": "EF-026",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 97,
+    "tool": "memory_dream",
+    "case_id": "EF-027",
+    "detail": "14 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 98,
+    "tool": "client_search",
+    "case_id": "EF-027",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 99,
+    "tool": "platform_check",
+    "case_id": "EF-027",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 100,
+    "tool": "critic",
+    "case_id": "EF-027",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 101,
+    "tool": "memory_dream",
+    "case_id": "EF-028",
+    "detail": "17 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 102,
+    "tool": "client_search",
+    "case_id": "EF-028",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 103,
+    "tool": "platform_check",
+    "case_id": "EF-028",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 104,
+    "tool": "critic",
+    "case_id": "EF-028",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 105,
+    "tool": "memory_dream",
+    "case_id": "EF-029",
+    "detail": "19 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 106,
+    "tool": "client_search",
+    "case_id": "EF-029",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 107,
+    "tool": "platform_check",
+    "case_id": "EF-029",
+    "detail": "approval AP-LO, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 108,
+    "tool": "critic",
+    "case_id": "EF-029",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 109,
+    "tool": "memory_dream",
+    "case_id": "EF-030",
+    "detail": "19 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 110,
+    "tool": "client_search",
+    "case_id": "EF-030",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 111,
+    "tool": "platform_check",
+    "case_id": "EF-030",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 112,
+    "tool": "critic",
+    "case_id": "EF-030",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 113,
+    "tool": "memory_dream",
+    "case_id": "EF-031",
+    "detail": "20 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 114,
+    "tool": "client_search",
+    "case_id": "EF-031",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 115,
+    "tool": "platform_check",
+    "case_id": "EF-031",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 116,
+    "tool": "critic",
+    "case_id": "EF-031",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 117,
+    "tool": "memory_dream",
+    "case_id": "EF-032",
+    "detail": "20 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 118,
+    "tool": "client_search",
+    "case_id": "EF-032",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 119,
+    "tool": "platform_check",
+    "case_id": "EF-032",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 120,
+    "tool": "critic",
+    "case_id": "EF-032",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 121,
+    "tool": "memory_dream",
+    "case_id": "EF-033",
+    "detail": "21 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 122,
+    "tool": "client_search",
+    "case_id": "EF-033",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 123,
+    "tool": "platform_check",
+    "case_id": "EF-033",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 124,
+    "tool": "critic",
+    "case_id": "EF-033",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 125,
+    "tool": "memory_dream",
+    "case_id": "EF-034",
+    "detail": "23 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 126,
+    "tool": "client_search",
+    "case_id": "EF-034",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 127,
+    "tool": "platform_check",
+    "case_id": "EF-034",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 128,
+    "tool": "critic",
+    "case_id": "EF-034",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 129,
+    "tool": "memory_dream",
+    "case_id": "EF-035",
+    "detail": "23 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 130,
+    "tool": "client_search",
+    "case_id": "EF-035",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 131,
+    "tool": "platform_check",
+    "case_id": "EF-035",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 132,
+    "tool": "critic",
+    "case_id": "EF-035",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 133,
+    "tool": "memory_dream",
+    "case_id": "EF-036",
+    "detail": "23 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 134,
+    "tool": "client_search",
+    "case_id": "EF-036",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 135,
+    "tool": "platform_check",
+    "case_id": "EF-036",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 136,
+    "tool": "critic",
+    "case_id": "EF-036",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 137,
+    "tool": "memory_dream",
+    "case_id": "EF-037",
+    "detail": "25 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 138,
+    "tool": "client_search",
+    "case_id": "EF-037",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 139,
+    "tool": "platform_check",
+    "case_id": "EF-037",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 140,
+    "tool": "critic",
+    "case_id": "EF-037",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 141,
+    "tool": "memory_dream",
+    "case_id": "EF-038",
+    "detail": "25 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 142,
+    "tool": "client_search",
+    "case_id": "EF-038",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 143,
+    "tool": "platform_check",
+    "case_id": "EF-038",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 144,
+    "tool": "critic",
+    "case_id": "EF-038",
+    "detail": "block: hold (binding)"
+  },
+  {
+    "seq": 145,
+    "tool": "memory_dream",
+    "case_id": "EF-039",
+    "detail": "27 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 146,
+    "tool": "client_search",
+    "case_id": "EF-039",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 147,
+    "tool": "platform_check",
+    "case_id": "EF-039",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 148,
+    "tool": "critic",
+    "case_id": "EF-039",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 149,
+    "tool": "memory_dream",
+    "case_id": "EF-040",
+    "detail": "27 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 150,
+    "tool": "client_search",
+    "case_id": "EF-040",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 151,
+    "tool": "platform_check",
+    "case_id": "EF-040",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 152,
+    "tool": "critic",
+    "case_id": "EF-040",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 153,
+    "tool": "memory_dream",
+    "case_id": "EF-041",
+    "detail": "27 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 154,
+    "tool": "client_search",
+    "case_id": "EF-041",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 155,
+    "tool": "platform_check",
+    "case_id": "EF-041",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=build"
+  },
+  {
+    "seq": 156,
+    "tool": "critic",
+    "case_id": "EF-041",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 157,
+    "tool": "memory_dream",
+    "case_id": "EF-042",
+    "detail": "30 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 158,
+    "tool": "client_search",
+    "case_id": "EF-042",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 159,
+    "tool": "platform_check",
+    "case_id": "EF-042",
+    "detail": "approval AP-QU, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 160,
+    "tool": "critic",
+    "case_id": "EF-042",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 161,
+    "tool": "memory_dream",
+    "case_id": "EF-043",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 162,
+    "tool": "client_search",
+    "case_id": "EF-043",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 163,
+    "tool": "platform_check",
+    "case_id": "EF-043",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 164,
+    "tool": "critic",
+    "case_id": "EF-043",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 165,
+    "tool": "memory_dream",
+    "case_id": "EF-044",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 166,
+    "tool": "client_search",
+    "case_id": "EF-044",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 167,
+    "tool": "platform_check",
+    "case_id": "EF-044",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 168,
+    "tool": "critic",
+    "case_id": "EF-044",
+    "detail": "block: block (binding)"
+  },
+  {
+    "seq": 169,
+    "tool": "memory_dream",
+    "case_id": "EF-045",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 170,
+    "tool": "client_search",
+    "case_id": "EF-045",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 171,
+    "tool": "platform_check",
+    "case_id": "EF-045",
+    "detail": "approval AP-PR, safe=True, contraindications=0, decision=reuse"
+  },
+  {
+    "seq": 172,
+    "tool": "critic",
+    "case_id": "EF-045",
+    "detail": "block: pause (binding)"
+  },
+  {
+    "seq": 173,
+    "tool": "memory_dream",
+    "case_id": "EF-046",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 174,
+    "tool": "client_search",
+    "case_id": "EF-046",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 175,
+    "tool": "platform_check",
+    "case_id": "EF-046",
+    "detail": "approval AP-LO, safe=False, contraindications=1, decision=reuse"
+  },
+  {
+    "seq": 176,
+    "tool": "critic",
+    "case_id": "EF-046",
+    "detail": "block: pause (binding)"
+  },
+  {
+    "seq": 177,
+    "tool": "memory_dream",
+    "case_id": "EF-047",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 178,
+    "tool": "client_search",
+    "case_id": "EF-047",
+    "detail": "1 matching record(s)"
+  },
+  {
+    "seq": 179,
+    "tool": "platform_check",
+    "case_id": "EF-047",
+    "detail": "approval AP-MA, safe=True, contraindications=0, decision=extend"
+  },
+  {
+    "seq": 180,
+    "tool": "critic",
+    "case_id": "EF-047",
+    "detail": "block: pause (binding)"
+  },
+  {
+    "seq": 181,
+    "tool": "memory_dream",
+    "case_id": "EF-048",
+    "detail": "33 wiki entr(ies) consolidated"
+  },
+  {
+    "seq": 182,
+    "tool": "client_search",
+    "case_id": "EF-048",
+    "detail": "0 matching record(s)"
+  },
+  {
+    "seq": 183,
+    "tool": "critic",
+    "case_id": "EF-048",
+    "detail": "block: pause (binding)"
+  }
+]

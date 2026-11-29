@@ -1,0 +1,42 @@
+[
+  {
+    "domain_id": "production",
+    "name": "Production & Scheduling",
+    "asset_count": 26,
+    "stages": {
+      "deployed": 26
+    },
+    "total_cost_per_day_usd": 1451.07,
+    "open_exceptions": 13
+  },
+  {
+    "domain_id": "maintenance",
+    "name": "Maintenance & Reliability",
+    "asset_count": 27,
+    "stages": {
+      "deployed": 27
+    },
+    "total_cost_per_day_usd": 1506.25,
+    "open_exceptions": 11
+  },
+  {
+    "domain_id": "quality",
+    "name": "Quality & Inspection",
+    "asset_count": 27,
+    "stages": {
+      "deployed": 27
+    },
+    "total_cost_per_day_usd": 1461.54,
+    "open_exceptions": 8
+  },
+  {
+    "domain_id": "logistics",
+    "name": "Logistics & Fulfilment",
+    "asset_count": 25,
+    "stages": {
+      "deployed": 25
+    },
+    "total_cost_per_day_usd": 1336.19,
+    "open_exceptions": 16
+  }
+]
